@@ -1,0 +1,136 @@
+/* styles.css — SKIBIDI GOONER MODE™ */
+
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Press+Start+2P&display=swap');
+
+body {
+  background: linear-gradient(135deg, #ff0000 0%, #660000 100%);
+  color: #fff;
+  font-family: 'Bangers', cursive;
+  padding: 20px;
+  margin: 0;
+  user-select: none;
+  overflow-x: hidden;
+  animation: skibidiPulse 4s infinite alternate ease-in-out;
+}
+
+@keyframes skibidiPulse {
+  0% {
+    filter: hue-rotate(0deg) saturate(1.2);
+  }
+
+  100% {
+    filter: hue-rotate(20deg) saturate(1.4);
+  }
+}
+
+.title {
+  font-size: 3.5rem;
+  text-align: center;
+  color: #fffc00;
+  text-shadow: 2px 2px 0 #000, 4px 4px 0 #ff00ff;
+  margin-bottom: 30px;
+  transform: rotate(-2deg);
+  animation: goonerBounce 1.5s infinite ease-in-out;
+}
+
+@keyframes goonerBounce {
+
+  0%,
+  100% {
+    transform: rotate(-2deg) scale(1);
+  }
+
+  50% {
+    transform: rotate(2deg) scale(1.05);
+  }
+}
+
+.Wrapper {
+  background: rgba(255, 255, 255, 0.05);
+  border: 3px dashed #fff;
+  border-radius: 20px;
+  padding: 20px;
+  backdrop-filter: blur(4px);
+  box-shadow: 0 0 20px #ff0000;
+  max-width: 800px;
+  margin: auto;
+}
+
+.skibditoilet {
+  background: #ff0055;
+  padding: 18px 24px;
+  margin-bottom: 12px;
+  border-radius: 16px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 3px solid #fff;
+  box-shadow: 0 0 10px #fff;
+  transition: all 0.2s ease;
+  animation: wiggle 1.5s infinite alternate ease-in-out;
+}
+
+.skibditoilet:hover {
+  transform: scale(1.05) rotate(-1deg);
+  background: #ff3366;
+  box-shadow: 0 0 20px #ffff00;
+}
+
+@keyframes wiggle {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  50% {
+    transform: rotate(1deg);
+  }
+
+  100% {
+    transform: rotate(-1deg);
+  }
+}
+
+.question {
+  font-size: 1.4rem;
+  color: #fff700;
+  text-shadow: 1px 1px #000;
+  flex: 1;
+}
+
+.skibditoilet span {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #00ffff;
+  transform: rotate(0deg);
+  transition: transform 0.2s ease;
+}
+
+.skibditoilet.open span {
+  transform: rotate(135deg);
+}
+
+.answer {
+  background: #000;
+  padding: 16px 24px;
+  margin-top: -8px;
+  margin-bottom: 16px;
+  border-radius: 0 0 16px 16px;
+  color: #00ffcc;
+  border-left: 4px solid #fffc00;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.75rem;
+  animation: answerDrop 0.4s ease-out forwards;
+}
+
+@keyframes answerDrop {
+  from {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}

@@ -16,7 +16,7 @@ const data = [
     },
     {
         id : "4",
-        question : "should windows and ubuntu users worship arch linux users and accecpt them as their overlord and should they become the servent of arch users????",
+        question : "should windows and ubuntu users worship arch linux users and accecpt them as their overlord and should they become the servents of arch users???? are arch users superior?? is arch better than every other distro?? say yes like a gooodd boyyy",
         answer : "yes"
     }
 
