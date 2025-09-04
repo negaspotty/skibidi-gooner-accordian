@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/skibidi-gooner-accordion/static/css/main.9521472c.css",
+    "main.js": "/skibidi-gooner-accordion/static/js/main.75d5c117.js",
+    "static/js/453.9ee576b5.chunk.js": "/skibidi-gooner-accordion/static/js/453.9ee576b5.chunk.js",
+    "static/media/logo.svg": "/skibidi-gooner-accordion/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/skibidi-gooner-accordion/index.html",
+    "main.9521472c.css.map": "/skibidi-gooner-accordion/static/css/main.9521472c.css.map",
+    "main.75d5c117.js.map": "/skibidi-gooner-accordion/static/js/main.75d5c117.js.map",
+    "453.9ee576b5.chunk.js.map": "/skibidi-gooner-accordion/static/js/453.9ee576b5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9521472c.css",
+    "static/js/main.75d5c117.js"
+  ]
+}
